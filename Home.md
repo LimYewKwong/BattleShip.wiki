@@ -4,6 +4,9 @@ Team member: Lim Yew Kwong, Sai ,Tie Teck Huong, Eric Hong
 ### Visual Style
 The battleship games have various visual style. Such as, cell shaded and abstract. The cell shaded version of the game would look like a cartoon. The cartoon version of the game will be more realistic that have some modern games graphic mechanisms, shadow, lighting and ambient. While for the abstract version, the graphic would look like an old 2D or 3D game. This kind of graphic look like a simple moving image with few animation and does not have complicated lighting and shadow effect.
 
+### Audio Style
+The games also contain various audio style. The background music and sound effect help the user enjoy the game. The sound effects include click icon sound and the action that users make in the game.
+
 ## Game screen and flow
 ![](https://user-images.githubusercontent.com/55531196/65672073-03bfa000-e07b-11e9-87c7-05d79ca1ea1a.jpg)  
 
