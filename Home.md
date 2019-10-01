@@ -74,7 +74,7 @@ This is the leaderboard that shows the score of the previous player. If there is
 
 ## Game flow
 ![](https://user-images.githubusercontent.com/55531196/65677723-b21c1300-e084-11e9-8edd-5f88447ed451.jpg) 
-_The picture above was to show the game flow_
+_The picture above shows the game flow_
 
 ## Gameplay
 ### How to play a digital battleship game? (rules and mechanics)
