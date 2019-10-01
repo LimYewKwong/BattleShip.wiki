@@ -16,7 +16,7 @@ The battleship games have various visual style. Such as, cell shaded and abstrac
 ![](https://user-images.githubusercontent.com/55531196/65672073-03bfa000-e07b-11e9-87c7-05d79ca1ea1a.jpg)  
 _The figure above is the introduction screen of Battleship_
 
-The picture has shown introduction and the splash screen of the game. As the "BattleShip" word has written on the introduction screen, people should be able know that what game they are playing at.
+The picture above has shown introduction screen and it is also the splash screen of the game. As the "BattleShip" word has written on the introduction screen, people should be able know that what game they are playing at.
 
 ![](https://user-images.githubusercontent.com/55531196/65672492-c3aced00-e07b-11e9-8d52-216235b9c15f.PNG)
 _Main Menu_
