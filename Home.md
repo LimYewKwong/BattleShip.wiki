@@ -6,6 +6,7 @@ Team member: Lim Yew Kwong, Sai ,Tie Teck Huong, Eric Hong
 Battleship game is a two player game. The game take place in and around the sea with help of four to five fully loaded ships with weapons. 1st player cannot able to see the 2nd players ship location, visa-versa. Each player has multiple chance to destroy the opponents ship, once the player hit the ship, player can witness the disappearance of the hit ship. Finally, winner is decided by who have at least one or more ship in their premises and also destroy all the opponents ship as well. 
 
 ### Target platform
+Battleship is a desktop application, which is a guessing type game for two players. The target platform of this game could be Windows, Mac OS X, Linux etc. Because of the software requirement and technical issue in developing mobile devices platform, the target platform stated previously is more suitable for our development team can apply at.
 
 ### Visual Style
 The battleship games have various visual style. Such as, cell shaded and abstract. The cell shaded version of the game would look like a cartoon. The cartoon version of the game will be more realistic that have some modern games graphic mechanisms, shadow, lighting and ambient. While for the abstract version, the graphic would look like an old 2D or 3D game. This kind of graphic look like a simple moving image with few animation and does not have complicated lighting and shadow effect.
