@@ -13,7 +13,7 @@ The battleship games have various visual style. Such as, cell shaded and abstrac
 
 ### Audio Style
 
-## Game screen and User Interface Description
+## How to Play
 ![](https://user-images.githubusercontent.com/55531196/65672073-03bfa000-e07b-11e9-87c7-05d79ca1ea1a.jpg)  
 _The figure above is the introduction screen of Battleship_
 
