@@ -3,11 +3,11 @@
 
 # GameResources.cs
 * 'using system.data' in line 6 is wrong so just remove the 'using system.data'
-* '_Fonts(font)' in line 76 cannot be used like a method 
-* '_Images(image)' in line 87 cannot be used like a method
-* '_Sounds(sound)' in line 98 cannot be used like a method
-* '_Music(music)' in line 109 cannot be used like a method
-* The argument of the foreach loop in line 264, 272, 280, 288 have error
+* '_Fonts(font)' in line 76 cannot be used like a method, change to '_Fonts[font]'
+* '_Images(image)' in line 87 cannot be used like a method, change to '_Images[image]'
+* '_Sounds(sound)' in line 98 cannot be used like a method, change to '_Sounds[sound]'
+* '_Music(music)' in line 109 cannot be used like a method, change to '_Music[music]'
+* The identifier of obj in the foreach loop in line 264, 272, 280, 288 have error, change to 'Font obj', 'Bitmap obj', 'SoundEffect obj', 'Music obj'
 
 # GameLogic.cs
 ### Below is to solve the 'does not exist' error
