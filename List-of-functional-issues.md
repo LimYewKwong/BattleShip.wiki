@@ -9,3 +9,11 @@
 * Non-invocable member 'GameResources._Images' cannot be used like a method in line 83
 * Non-invocable member 'GameResources._Fonts' cannot be used like a method in line 72
 
+## GameLogic.cs
+* The name 'SwinGame' does not exist in the current context in line 6, 11, 17, 19
+* The name 'LoadResources' does not exist in the current context in line 9
+* The name 'HandleUserInput' does not exist in the current context in line 15
+* The name 'GameMusic' does not exist in the current context in line 11
+* The name 'FreeResources' does not exist in the current context in line 22
+* The name 'DrawScreen' does not exist in the current context in line 16
+* The name 'CurrentState' does not exist in the current context in line 17
