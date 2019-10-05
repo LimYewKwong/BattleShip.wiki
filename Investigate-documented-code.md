@@ -1,4 +1,4 @@
-# Investigate and debug the documented code
+# Investigate documented code
 ## GameState.cs
 * 'using system.data' in line 6 is wrong so just remove the 'using system.data'
 
