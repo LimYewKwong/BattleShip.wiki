@@ -3,6 +3,7 @@
 * Every code are documented
 
 ## GameResources.cs
+### Missing documented code
 * public static class GameResources
 * 4 private static Dictionary
 * 4 private static Bitmap, 1 private static Font, 1 private static SoundEffect
