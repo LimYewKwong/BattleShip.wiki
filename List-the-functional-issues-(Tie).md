@@ -1,14 +1,10 @@
 ## HighScoreController.cs
--The type or namespace name 'Data' does not exist in the namespace 'System'
+-The type or namespace name 'Data' does not exist in the namespace 'System' in line 6
 
 ## MenuController.cs
-The type or namespace name 'Data' does not exist in the namespace 'System'
+The type or namespace name 'Data' does not exist in the namespace 'System' in line 6
 
 ## UtilityFunctions.cs
--Error	8	The type or namespace name 'Data' does not exist in the namespace 'System' (are you missing an assembly reference?)	C:\Users\Asus\Desktop\converted_battleship\src\UtilityFunctions.cs	6
--Error	17	The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?)	C:\Users\Asus\Desktop\converted_battleship\src\UtilityFunctions.cs	27
--Error	18	The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?)	C:\Users\Asus\Desktop\converted_battleship\src\UtilityFunctions.cs	28
--Error	19	The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?)	C:\Users\Asus\Desktop\converted_battleship\src\UtilityFunctions.cs	29
--Error	20	The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?)	C:\Users\Asus\Desktop\converted_battleship\src\UtilityFunctions.cs	31
-
--Error	30	The type or namespace name 'Sprite' could not be found (are you missing a using directive or an assembly reference?)	C:\Users\Asus\Desktop\converted_battleship\src\UtilityFunctions.cs	265
+-The type or namespace name 'Data' does not exist in the namespace in line 6
+-The type or namespace name 'Color' could not be found in line 27,28,29,31,32,33,34,36,37,38,39 and 41
+-The type or namespace name 'Sprite' could not be found in line 265
