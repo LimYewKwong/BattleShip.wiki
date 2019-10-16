@@ -45,7 +45,7 @@
 
     * **AIOption:** Enum of AI Options. 
 
-    * **AIPlayer:** It contains implementaion of AI for the players. 
+    * **AIPlayer:** It contains implementation of AI for the players. 
 
     * **AttackResult:** It shows the output result after every shot from the players. 
 
@@ -54,11 +54,11 @@
     * **Direction:** Enum of Direction for the players. It works as a guide. 
 
     * **ISeaGrid:** It is an interface that holds signature to display and allow the player to shoot on the grid
-                    Player and as well as contains an implementation of the player.
+      Player and as well as contains an implementation of the player.
 
     * **ResultOfAttack:** Enum of ResultOfAttack.
 
-    * **SeaGrid:** It is the grid which the ships were deployed.
+    * **SeaGrid:** It is the grid in which the ships were deployed.
 
     * **SeaGridAdapter:** Masking the position of the ship.
 
