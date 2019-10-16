@@ -18,16 +18,25 @@
                   game start sound, water shot sound, winner sound.   
 
 3) **Src:** It contains all the programming code of the game. They are  
-    DeplotmentController.cs: It controls the players actions during deployment phase.
-    DiscoveryController.cs: It handles the actions of the player during the game phase.
-    EndingGameController.cs: It shows the result of the both players in the end of the game.
-    GameController.cs: It manages the current state of the user game and display it.
-    GameLogice.cs: It contains all logic of game.
-    GameResources.cs: It stores all the resources of the file. For instance, image,sound and so on.
-    GameState.cs: It consist of 8 type of Enum file.
-    HighScoreController.cs: It display all time high score for the players.
-    MenuController.cs: It handles the UI interacton for Menu setting and Main Menu.
-    UtilityFunctions.cs:  It contains method of drawing as well as interaction of the mouse. 
+    * DeplotmentController.cs: It controls the players actions during deployment phase. 
+
+    * DiscoveryController.cs: It handles the actions of the player during the game phase. 
+
+    * EndingGameController.cs: It shows the result of the both players in the end of the game. 
+
+    * GameController.cs: It manages the current state of the user game and display it. 
+
+    * GameLogice.cs: It contains all logic of game. 
+
+    * GameResources.cs: It stores all the resources of the file. For instance, image,sound and so on. 
+
+    * GameState.cs: It consist of 8 type of Enum file. 
+
+    * HighScoreController.cs: It display all time high score for the players.
+
+    * MenuController.cs: It handles the UI interacton for Menu setting and Main Menu.
+
+    * UtilityFunctions.cs:  It contains method of drawing as well as interaction of the mouse. 
 
 3.1)**src/Model**
     AIHardPlayer: It contains implementation of hard AI
