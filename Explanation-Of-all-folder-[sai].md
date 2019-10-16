@@ -54,7 +54,7 @@
     * **Direction: **Enum of Direction for the players. It works as a guide. 
 
     * **ISeaGrid: **It is an interface that hold signature to display and allow player to shoot on the grid
-Player and as well as contains implementation of player.
+                    Player and as well as contains implementation of player.
 
     * **ResultOfAttack: **Enum of ResultOfAttack.
 
