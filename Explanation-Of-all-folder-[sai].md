@@ -18,43 +18,57 @@
                   game start sound, water shot sound, winner sound.   
 
 3) **Src:** It contains all the programming code of the game. They are  
-    * DeplotmentController.cs: It controls the players actions during deployment phase. 
+    * **DeplotmentController.cs:** It controls the players actions during deployment phase. 
 
-    * DiscoveryController.cs: It handles the actions of the player during the game phase. 
+    * **DiscoveryController.cs:** It handles the actions of the player during the game phase. 
 
-    * EndingGameController.cs: It shows the result of the both players in the end of the game. 
+    * **EndingGameController.cs:** It shows the result of the both players in the end of the game. 
 
-    * GameController.cs: It manages the current state of the user game and display it. 
+    * **GameController.cs:** It manages the current state of the user game and display it. 
 
-    * GameLogice.cs: It contains all logic of game. 
+    * **GameLogice.cs:** It contains all logic of game. 
 
-    * GameResources.cs: It stores all the resources of the file. For instance, image,sound and so on. 
+    * **GameResources.cs:** It stores all the resources of the file. For instance, image,sound and so on. 
 
-    * GameState.cs: It consist of 8 type of Enum file. 
+    * **GameState.cs:** It consist of 8 type of Enum file. 
 
-    * HighScoreController.cs: It display all time high score for the players.
+    * **HighScoreController.cs:** It display all time high score for the players.
 
-    * MenuController.cs: It handles the UI interacton for Menu setting and Main Menu.
+    * **MenuController.cs:** It handles the UI interacton for Menu setting and Main Menu.
 
-    * UtilityFunctions.cs:  It contains method of drawing as well as interaction of the mouse. 
+    * **UtilityFunctions.cs:**  It contains method of drawing as well as interaction of the mouse. 
 
 3.1)**src/Model**
-    AIHardPlayer: It contains implementation of hard AI
-    AIMediumPlayer: It contains implementation of medium AI.
-    AIOption: Enum of AI Options.
-    AIPlayer: It contains implementaion of AI for the players.
-    AttackResult: It shows the output result after every shots from the players.
-    BattleShipsGame: It provides the control the game flow.
-    Direction: Enum of Direction for the players. It works as a guide.
-    ISeaGrid: It is an interface that hold signature to display and allow player to shoot on the grid
+    * **AIHardPlayer:** It contains implementation of hard AI. 
+
+    * **AIMediumPlayer:** It contains implementation of medium AI. 
+
+    * **AIOption:** Enum of AI Options. 
+
+    * **AIPlayer: **It contains implementaion of AI for the players. 
+
+    * **AttackResult: **It shows the output result after every shots from the players. 
+
+    * **BattleShipsGame: **It provides the control the game flow. 
+
+    * **Direction: **Enum of Direction for the players. It works as a guide. 
+
+    * **ISeaGrid: **It is an interface that hold signature to display and allow player to shoot on the grid
 Player and as well as contains implementation of player.
-    ResultOfAttack: Enum of ResultOfAttack.
-    SeaGrid: It is the grid which the ships were deployed.
-    SeaGridAdapter: Masking the position of the ship.
-    Ship: It contains details about the all ship in the Battelship.
-    ShipName: Enum of ShipName.
-    Tile: It knows the players coordinate and state.
-    TileView: Enum of TileView. 
+
+    * **ResultOfAttack: **Enum of ResultOfAttack.
+
+    * **SeaGrid: **It is the grid which the ships were deployed.
+
+    * **SeaGridAdapter: **Masking the position of the ship.
+
+    * **Ship: **It contains details about the all ship in the Battelship.
+
+    * **ShipName: **Enum of ShipName.
+
+    * **Tile: **It knows the players coordinate and state.
+
+    * **TileView: **Enum of TileView. 
 
 4) **Clean:** It contains the build/temp files of clean. 
 5) **Contributors:** It contains information about the each contributors. 
