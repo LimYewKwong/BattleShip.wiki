@@ -38,9 +38,11 @@
 
     * **UtilityFunctions.cs:**  It contains the method of drawing as well as the interaction of the mouse. 
 
-3.1)**src/Model**  
+3.1)**src/Model** : 
     * **AIHardPlayer:** It contains the implementation of hard AI.    
-    * **AIMediumPlayer:** It contains the implementation of medium AI. 
+ 
+    * **AIMediumPlayer:** It contains the implementation of medium AI.  
+
     * **AIOption:** Enum of AI Options. 
 
     * **AIPlayer:** It contains the implementation of AI for the players. 
